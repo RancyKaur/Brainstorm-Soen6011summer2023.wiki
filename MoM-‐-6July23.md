@@ -3,11 +3,15 @@
 ### Meeting Details
 ---
 Date: 			06-July-2023	
+
 Duration:		90 minutes
+
 Meeting Type:		In-Person
+
 Meeting Location: 	Webster Library Room 451
 
 Note Taker: 		Rancy
+
 Participants:		
 +Aakansha
 +Naman
@@ -15,6 +19,7 @@ Participants:
 +Preet
 +Rancy
 +Ronak
+
 ---	
 		
 ### Meeting Goal
