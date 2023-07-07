@@ -13,12 +13,12 @@ Meeting Location: 	Webster Library Room 451
 Note Taker: 		Rancy
 
 Participants:		
-+Aakansha
-+Naman
-+Prabhjot
-+Preet
-+Rancy
-+Ronak
+* Aakansha
+* Naman
+* Prabhjot
+* Preet
+* Rancy
+* Ronak
 
 ---	
 		
