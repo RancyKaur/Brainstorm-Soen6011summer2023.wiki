@@ -30,7 +30,7 @@ Objective of this meeting
 * Create draft of user stories and split them into tasks
 ---
 
-###Decisions
+### Decisions
 
 * We reviewed required features that are needed for this project
 * There are 4 mandatory features that we used as required user stories
@@ -39,7 +39,7 @@ Objective of this meeting
 * We will meet tomorrow again to discuss about technology and finalize stories and tasks
 ---
 
-###Action Items
+### Action Items
 
-*Preet - To update MoM
-*Aakansha - To update draft of these stories on ReadMe file
+* Preet - To update MoM
+* Aakansha - To update draft of these stories on ReadMe file
