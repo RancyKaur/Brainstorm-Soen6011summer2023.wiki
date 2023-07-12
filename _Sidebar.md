@@ -5,8 +5,8 @@
       <li>Sprint 1
         <ul>
            <li><a href="https://github.com/nmnKumar/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-6July23">MoM - 06-July</a></li>
-           <li><a href="https://github.com/nmnKumar/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-09-July-2023">Mom - 09-July</a></li>
-           <li><a href="https://github.com/nmnKumar/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-11-July-2023">Mom - 11-July</a></li>
+           <li><a href="https://github.com/nmnKumar/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-09-July-2023">MoM - 09-July</a></li>
+           <li><a href="https://github.com/nmnKumar/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-11-July-2023">MoM - 11-July</a></li>
         </ul>
       </li>
     </ul>
