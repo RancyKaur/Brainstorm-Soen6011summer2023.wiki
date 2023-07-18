@@ -12,6 +12,9 @@
      <li>Sprint 2
        <ul>
            <li><a href="https://github.com/RancyKaur/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-14-July">MoM - 14-July</a></li>
+           <li><a href="https://github.com/RancyKaur/Brainstorm-Soen6011summer2023/wiki/Mom-%E2%80%9017%E2%80%90July">MoM - 14-July</a></li>
+
+
        </ul>
     </ul>
   </li>
