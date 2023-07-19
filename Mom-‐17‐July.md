@@ -12,7 +12,7 @@
 **Meeting Location**: 	Zoom https://us05web.zoom.us/j/86980041276?pwd=ryrM2IAPwYCt09Mg5sqatdygQXzlXX.1
                              https://us05web.zoom.us/j/84317420791?pwd=UAYdoO4s56CNm5I0IfEwzWfEw7w4se.1
 
-**Note Taker**: 		Aakansha
+**Note Taker**: 		Prabhjot
 
 **Participants**:		
 * Aakansha
