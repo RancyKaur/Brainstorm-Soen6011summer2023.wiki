@@ -42,8 +42,7 @@
       <li>
         <a
           href="https://github.com/RancyKaur/Brainstorm-Soen6011summer2023/wiki/MoM-%E2%80%90-14-July"
-          >MoM - 14-July</a
-        >
+          >MoM - 14-July</a>
       </li>
       <li>
         <a
@@ -57,8 +56,9 @@
           </li>
     </ul>
     </li>
+    </ul>
     <ul>
- <li>
+    <li>
         Sprint 3
         <ul>
        <li>
