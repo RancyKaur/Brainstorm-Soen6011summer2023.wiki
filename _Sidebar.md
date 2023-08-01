@@ -66,6 +66,10 @@
               href="https://github.com/RancyKaur/Brainstorm-Soen6011summer2023/wiki/MoM%E2%80%9023-July"
             >MoM - 23-July</a>
           </li>
+       <li>
+            <a href ="https://github.com/RancyKaur/Brainstorm-Soen6011summer2023/wiki/MOM-%E2%80%90-29-July">
+             MoM - 29-July<a/>
+          </li>
     </ul>
   </li>
     </ul>
